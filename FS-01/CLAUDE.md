@@ -81,7 +81,7 @@ PAYMENT_PROVIDER=mock docker compose up -d api worker   # temporarily, when .env
 - Keys, passwords, tokens and connection strings never go into chat or Git (`.env` is git-ignored); only test keys.
 - Don't enable anything billable (Oracle PAYG, RDS, AWS upgrades) without the user deciding.
 
-## Progress and pending (as of Tue 17 Nov 2026, 08:00 IST; deadline Fri 20 Nov, one submission)
+## Progress and pending (as of 13 Dec 2026; submitted Fri 20 Nov)
 
 **Build: complete and live.** Frontend https://shopsphere-fs01.vercel.app (Vercel, builds from `main`), API
 https://shopsphere-adarsh.duckdns.org (EC2 t4g.small, Ubuntu 24.04 arm64; repo at `~/Rout_Adarsh_Pradhan_Capstone_Projects`
@@ -98,14 +98,14 @@ check it on the 18th), UptimeRobot, Razorpay test webhook verified (payment.capt
 doc 12), docs audit (all links/anchors resolve, stale "Day N" notes removed, day plan ticked). Tests now: 97 unit, 104
 integration, 65 frontend, smoke test. `main` has a ruleset blocking force pushes and deletion.
 
-**Left (user unless noted):**
-- Claude: presentation outline (10 min: problem, design, challenges, results, next steps), reflection template, demo
-  video script.
-- Wed 18: check the live site after the first PostgreSQL nightly reset (products 214, sign-in works); record the demo
-  video (Drive link, anyone with the link).
-- Thu 19: slides + rehearse twice; write the individual reflection (in the user's own words).
-- Fri 20: submit once: GitHub link, Vercel URL + API URL, demo logins and the live demo password in the form's notes
-  (not in the README), FS-04 live link, Drive folder link.
-- Optional tidy-up after submission: delete the unused MongoDB Atlas cluster + its IP rule, old S3 photos under the
-  pre-migration store ids, `~/.shopsphere/baseline.archive.gz` on the server. Seeded orders are dated around 17 Nov, so
-  the 7-day analytics view thins out after ~24 Nov (30-day view is fine).
+**20 Nov: submitted** (one form for FS-01 and FS-04): repo root link, Vercel URL, Drive folder (presentation
+recordings, reflections, slides), demo logins with the live password in the form's notes only. Reflection in
+`docs/guides/REFLECTION.md`.
+
+**After submission (13 Dec):** the unused MongoDB Atlas cluster and its project were deleted; nothing used them.
+
+**Left, optional:**
+- Old S3 photos under the pre-migration store ids; `~/.shopsphere/baseline.archive.gz` on the server.
+- SSH to the server times out: the security group's port-22 rule allows only an old home IP. Set it to "My IP" first.
+- The AWS free plan ends around the end of Jan 2027: decide whether to keep the server running (billable).
+- Seeded orders are dated around 17 Nov, so the 7-day analytics view is thin (30-day view is fine).
